@@ -1,7 +1,7 @@
-# Progettazione e simulazione di un'antenna log-periodica a banda larga
+<p align="center"><strong>Progettazione e simulazione di un'antenna log-periodica a banda larga</strong>
 
 
-<img width="546" height="448" alt="Screenshot 2026-11-26 183224" src="https://github.com/user-attachments/assets/c4dcc410-011f-4db8-a40d-226f67a875ae" />
+<p align="center"><img width="546" height="448" alt="Screenshot 2026-11-26 183224" src="https://github.com/user-attachments/assets/c4dcc410-011f-4db8-a40d-226f67a875ae" />
 
 
 
